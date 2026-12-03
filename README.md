@@ -78,9 +78,13 @@ I'm a full-stack engineer and team lead who builds fast, scalable, and secure we
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Osunjimi&theme=react&show_icons=true&count_private=true" alt="GitHub stats" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Osunjimi&theme=react&layout=compact" alt="Top languages" />
-  
+  <img width="48%" src="https://raw.githubusercontent.com/Osunjimi/Osunjimi/main/profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" />
+  <img width="48%" src="https://raw.githubusercontent.com/Osunjimi/Osunjimi/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most used languages by commits" />
+</p>
+
+<p align="left">
+  <img width="48%" src="https://raw.githubusercontent.com/Osunjimi/Osunjimi/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per language" />
+  <img width="48%" src="https://streak-stats.demolab.com?user=Osunjimi&theme=react&hide_border=false" alt="GitHub streak" />
 </p>
 
 ---
